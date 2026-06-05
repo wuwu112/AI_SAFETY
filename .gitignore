@@ -1,0 +1,6 @@
+__pycache__/
+training_checkpoints/
+# 忽略下载的大模型文件夹
+Qwen2-1.5B-Instruct/
+Qwen2.5-3B-Instruct/
+qwen2_1.5b_defense_lora/
